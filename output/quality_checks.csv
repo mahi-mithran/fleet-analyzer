@@ -1,0 +1,6 @@
+check,result
+Rows in file,5000
+Duplicate order numbers,0
+Missing finish date,43
+Due date before create date,62
+Rows where total cost = labour + parts + commercial (%),1.2
